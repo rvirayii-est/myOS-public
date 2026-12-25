@@ -22,7 +22,8 @@ table for the projects it manages.
 | Architecture | `docs/architecture.md`, `docs/agents.md` |
 | Rules and invariants | Hard rules in `CLAUDE.md`; `docs/security-and-guards.md`, `docs/security.md`, `config/exclusion-policy.json` |
 | Decisions | Not kept as a separate log; see the commit history |
-| Engineering status | `git log` (3 commits, 2026-10-15, at `origin/main` f7137b3) |
+| Engineering status | `git log` (code last changed 2026-10-15 at f7137b3; later commits are docs only) |
+| Environments | None: no server, database or identity provider. It runs on the user's own PC. There is no `docs/ENVIRONMENTS.md`, and no workstation or local-stack decision applies to this repository (checked 2026-12-25). |
 | Handover | None recorded |
 | Workflows | `workflows/*.md` |
 | Runbooks | `docs/backup-and-recovery.md`, `docs/graphify.md`, `docs/corpus-review-guide.md`; scripts `scripts/install.ps1`, `backup.ps1`, `restore.ps1`, `uninstall.ps1` |
