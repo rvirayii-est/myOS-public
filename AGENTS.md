@@ -18,7 +18,7 @@ Hard rules (same as CLAUDE.md): no invented facts, no unevidenced "passed" tests
 repos are read-only for myOS workflows, engagements stay separate, and no vault content goes
 to Graphify unless the corpus is approved by the owner.
 
-**File map (this repository):** no `docs/ENGINEERING-STATUS.md`, `docs/HANDOVER.md`, `docs/DECISIONS.md` or `docs/BUSINESS-RULES.md`; engineering status and decisions are the git history, rules and invariants are the hard rules in `CLAUDE.md` plus `docs/security-and-guards.md`, and no handover is recorded. `docs/agent-memory/` is not kept in this public repository. Full index: `docs/CONTEXT.md`.
+**File map (this repository):** status in `docs/ENGINEERING-STATUS.md`, decisions and pending owner approvals in `docs/DECISIONS.md`, test evidence in `docs/TEST-EVIDENCE.md`. There is no `docs/HANDOVER.md` or `docs/BUSINESS-RULES.md`: next steps are in the status file, and rules and invariants are the hard rules in `CLAUDE.md` plus `docs/security-and-guards.md`. `docs/agent-memory/` is not kept in this public repository. Full index: `docs/CONTEXT.md`.
 
 <!-- agent-governance:begin v1 2026-12-25 -->
 ## Agent rules (every AI agent: Claude, Codex, Junie, others)
