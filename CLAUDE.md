@@ -1,5 +1,7 @@
 # myOS - Layer 0 orientation
 
+@AGENTS.md
+
 You are inside **myOS**, the owner's personal AI operating system on this PC.
 myOS is a router and memory system. It holds no product code.
 

@@ -13,3 +13,22 @@ the details live in the files referenced below. Do not duplicate them here.
 Hard rules (same as CLAUDE.md): no invented facts, no unevidenced "passed" tests, product
 repos are read-only for myOS workflows, engagements stay separate, and no vault content goes
 to Graphify unless the corpus is approved by the owner.
+
+<!-- agent-governance:begin v1 2026-12-25 -->
+## Agent rules (every AI agent: Claude, Codex, Junie, others)
+
+Owner-approved portfolio standard, 2026-12-25. It applies to every session. Repository documents are the source of truth; chat history and per-machine memory are not.
+
+1. **Read first.** Read this file, then `docs/CONTEXT.md` (the index), `docs/ENGINEERING-STATUS.md` and `docs/HANDOVER.md`. After that, read only the specs the task needs.
+2. **Check state.** Run `git status`, `git branch --show-current`, `git worktree list` and `git fetch` before you change anything. Uncommitted changes you did not make belong to someone else, so never stash, reset, revert or commit them.
+3. **Isolate concurrent work.** If the checkout is dirty, on another task's branch, or in use by another agent, work in your own worktree: `git worktree add ../worktrees/<task> -b <branch> origin/<default>`. Use one task per branch.
+4. **Respect decisions.** `docs/DECISIONS.md` and `docs/BUSINESS-RULES.md` bind you. To change one, add a new dated entry with the owner's approval. Never diverge silently.
+5. **Show evidence.** Run the tests that cover your change and report the command and its result. Do not claim "done" without evidence. Say what you did not verify.
+6. **Leave context behind.** Before you finish:
+   - Update `docs/ENGINEERING-STATUS.md`: what changed, branch and commit, tests, next step, blockers.
+   - Update `docs/HANDOVER.md`.
+   - Record new decisions in `docs/DECISIONS.md`.
+   - Put durable facts in `docs/agent-memory/` and list them in its `MEMORY.md`. Never put them in `~/.claude` or `~/.codex`.
+7. **Never act without the owner's explicit authorization in this session:** deploy; restart services, servers or apps; change production data or configuration; rotate credentials; force-push or rewrite history; delete branches or worktrees; merge to the default branch.
+8. **Confidentiality.** Never commit secrets, tokens, passwords, credentialed connection strings, customer or employee records, personal data, or transcripts. Private repositories follow the same rule. Credentials live in gitignored `.env` files or the owner's vault; documents name the variable, never the value.
+<!-- agent-governance:end -->
